@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAPCHAK.UZ | Chapchak non</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #fffaf1;
+            color: #382515;
+        }
+
+        header {
+            background: #512d18;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo img {
+            width: 65px;
+            height: 65px;
+            object-fit: contain;
+            background: white;
+            border-radius: 50%;
+        }
+
+        .logo h2 {
+            color: #ffcf75;
+            font-size: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcf75;
+        }
+
+        .hero {
+            min-height: 430px;
+            background: linear-gradient(120deg, #4b2815, #a65e25);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            color: #ffcf75;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 650px;
+            line-height: 1.7;
+        }
+
+        .hero .bread {
+            font-size: 85px;
+            margin-bottom: 15px;
+        }
+
+        .section {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 32px;
+            color: #713e20;
+            margin-bottom: 25px;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .product-card {
+            max-width: 400px;
+            margin: 25px auto 0;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+            box-shadow: 0 5px 20px #00000012;
+        }
+
+        .product-card .bread {
+            font-size: 75px;
+        }
+
+        .product-card h3 {
+            color: #713e20;
+            font-size: 24px;
+            margin: 15px;
+        }
+
+        .branches {
+            background: #f4e6d2;
+        }
+
+        .branch-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 950px;
+            margin: 30px auto 0;
+        }
+
+        .branch {
+            background: white;
+            padding: 28px;
+            border-radius: 16px;
+            box-shadow: 0 5px 15px #00000012;
+            transition: 0.3s;
+        }
+
+        .branch:hover {
+            transform: translateY(-6px);
+        }
+
+        .branch h3 {
+            font-size: 23px;
+            color: #713e20;
+            margin-bottom: 18px;
+        }
+
+        .branch p {
+            margin-bottom: 15px;
+            font-size: 17px;
+        }
+
+        .branch a {
+            display: inline-block;
+            background: #713e20;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .branch a:hover {
+            background: #a65e25;
+        }
+
+        .instagram {
+            background: white;
+        }
+
+        .instagram a {
+            display: inline-block;
+            margin-top: 15px;
+            background: #a52c66;
+            color: white;
+            padding: 14px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .instagram p {
+            margin: 12px;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #382015;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+            line-height: 2;
+        }
+
+        footer a {
+            color: #ffcf75;
+            text-decoration: none;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                width: 100%;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .branch-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Chapchak logotipi">
+            <h2>CHAPCHAK.UZ</h2>
+        </div>
+
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#about">Biz haqimizda</a>
+            <a href="#product">Mahsulot</a>
+            <a href="#branches">Filiallar</a>
+            <a href="#contact">Aloqa</a>
+        </nav>
+    </header>
+
+    <!-- BOSH SAHIFA -->
+    <section class="hero" id="home">
+        <div class="bread"></div>
+        <h1>CHAPCHAK NON</h1>
+        <p>
+            CHAPCHAK.UZ — mazali va sifatli non
+            mahsulotlari olami!
+        </p>
+    </section>
+
+    <!-- BIZ HAQIMIZDA -->
+    <section class="section about" id="about">
+        <h2>Biz haqimizda</h2>
+        <p>
+            CHAPCHAK.UZ — mijozlarga sifatli Chapchak non
+            yetkazib berishga intiladigan brend.
+            Bizda bir xil turdagi Chapchak non mavjud.
+            Sizni filiallarimizda kutib qolamiz!
+        </p>
+    </section>
+
+    <!-- MAHSULOT -->
+    <section class="section" id="product">
+        <h2>Bizning mahsulotimiz</h2>
+
+        <div class="product-card">
+            <div class="bread"></div>
+            <h3>Chapchak non</h3>
+            <p>Sifatli va mazali Chapchak non.</p>
+        </div>
+    </section>
+
+    <!-- FILIALLAR -->
+    <section class="section branches" id="branches">
+        <h2>Bizning filiallarimiz</h2>
+
+        <div class="branch-container">
+
+             <div class="branch">
+                <h3>Boss</h3>
+                <p>📞 +998 88 392 77 78</p>
+                <a href="tel:+998883927778">
+                    Qo‘ng‘iroq qilish
+                </a>
+            </div>
+            <div class="branch">
+                <h3>Trikotajka filiali</h3>
+                <p>📞 +998 94 623 77 78</p>
+                <a href="tel:+998946237778">
+                    Qo‘ng‘iroq qilish
+                </a>
+            </div>
+
+            <div class="branch">
+                <h3>65-maktab filiali</h3>
+                <p>📞 +998 93 579 77 78</p>
+                <a href="tel:+998935797778">
+                    Qo‘ng‘iroq qilish
+                </a>
+            </div>
+
+            <div class="branch">
+                <h3>Yangi yo‘l filiali</h3>
+                <p>📞 +998 94 815 77 78</p>
+                <a href="tel:+998948157778">
+                    Qo‘ng‘iroq qilish
+                </a>
+            </div>
+
+            <div class="branch">
+                <h3>Pabeda filiali</h3>
+                <p>📞 +998 97 392 77 78</p>
+                <a href="tel:+998973927778">
+                    Qo‘ng‘iroq qilish
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="section instagram" id="contact">
+        <h2>Bizni Instagramda kuzating</h2>
+
+        <p>📸 Instagram: @chapchak.uz1</p>
+
+        <a href="https://www.instagram.com/chapchak.uz1/"
+           target="_blank">
+            Instagramga o'tish
+        </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>CHAPCHAK.UZ</h2>
+        <p>Bizning har bir nonimiz — sizga bo'lgan hurmatimiz.</p>
+        <p>📞 <a href="tel:+998883927778">+998 88 392 77 78</a></p>
+        <p>© 2026 CHAPCHAK.UZ. Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+</body>
+</html>
